@@ -20,8 +20,12 @@ Jogo da Forca para terminal, feito em Python com interface estilizada usando Col
 
 
 ## Exemplo de uso
-  === Jogo da Forca ===
-  Palavra: _ _ _ _ _ _
-  Tentativas restantes: 6
-  Letras erradas:
-  Digite uma letra:
+- === Jogo da Forca ===
+- Palavra: _ _ _ _ _ _
+- Tentativas restantes: 6
+- Letras erradas:
+- Digite uma letra:
+
+## Autor
+
+- Wellington Souza
